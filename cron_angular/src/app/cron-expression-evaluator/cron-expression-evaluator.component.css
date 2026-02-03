@@ -1,0 +1,42 @@
+/* Layout and typography for cron evaluator */
+.cron-evaluator {
+  text-align: left;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.cron-evaluator label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+#cronInput {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.parsed-fields {
+  margin-top: 20px;
+}
+
+.parsed-fields h4 {
+  margin: 0 0 10px;
+}
+
+.cron-field {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.cron-field span {
+  color: #0b9444;
+  font-weight: 600;
+  margin-left: 4px;
+}
